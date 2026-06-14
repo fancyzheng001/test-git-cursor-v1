@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>待办清单 · Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="app-header">
+            <h1>我的待办清单</h1>
+            <p class="subtitle" id="dateText"></p>
+        </header>
+
+        <form class="input-row" id="todoForm">
+            <input
+                type="text"
+                id="todoInput"
+                placeholder="想做点什么？按回车添加…"
+                autocomplete="off"
+                maxlength="120"
+            />
+            <button type="submit" class="add-btn" aria-label="添加">添加</button>
+        </form>
+
+        <div class="filters" id="filters">
+            <button class="filter-btn active" data-filter="all">全部</button>
+            <button class="filter-btn" data-filter="active">未完成</button>
+            <button class="filter-btn" data-filter="completed">已完成</button>
+        </div>
+
+        <ul class="todo-list" id="todoList"></ul>
+
+        <div class="empty-state" id="emptyState">
+            <div class="empty-emoji">🗒️</div>
+            <p>暂无任务，添加一个开始吧！</p>
+        </div>
+
+        <footer class="app-footer">
+            <span id="itemsLeft">0 项未完成</span>
+            <button class="clear-btn" id="clearCompleted">清除已完成</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
